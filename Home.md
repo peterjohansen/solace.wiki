@@ -15,6 +15,8 @@ window.println("You can now enter input below:");
 window.println();
 ```
 
+If you choose to extend the class, you can override `Window.processInput(Object)` instead of setting an input listener.
+
 ## Using the Console
 The console is a text-based user interface the receives input from the user by polling. This means that the user can only enter input when the program requests it and that execution will halt until acceptable input has been submitted.
 
